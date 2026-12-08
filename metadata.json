@@ -1,0 +1,6 @@
+{
+  "name": "Park Flow",
+  "description": "Aplikasi reservasi parkir pintar khusus satu pusat perbelanjaan dengan pemilihan kendaraan, lantai B1/B2, denah parkir interaktif 2D, dan tiket digital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
